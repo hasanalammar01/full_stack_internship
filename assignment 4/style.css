@@ -1,0 +1,32 @@
+body {
+    perspective: 1000px;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.6s ease;
+}
+
+.bo1 {
+    background-image: url("images/beautiful-lake.jpg");
+    top: 50px;
+    left: 50px;
+}
+
+.bo2 {
+    background-image: url("images/beautiful-lake.jpg");
+    top: 300px;
+    left: 50px;
+}
+
+.bo1:hover {
+    transform: rotateX(180deg);
+}
+
+.bo2:hover {
+    transform: rotateY(180deg);
+}

@@ -1,0 +1,182 @@
+:root {
+    --theme-ink: #151a22;
+    --theme-surface: #202733;
+    --theme-slate: #354052;
+    --theme-steel: #68778a;
+    --theme-mist: #b8c2cd;
+    --theme-cloud: #e1e5e9;
+    --theme-accent: #b99672;
+    --theme-accent-light: #d3b18c;
+    --theme-text: #eef1f4;
+    --theme-muted: #9ca8b5;
+    --theme-shadow: rgba(8, 12, 18, 0.28);
+}
+
+body {
+    background-color: var(--theme-ink);
+    color: var(--theme-text);
+}
+
+h1, h2, h3, h4, h5, h6,
+p, li, label,
+.nav_logo a,
+.nav_bar li a,
+.right_navbar a,
+.navbar a,
+.navbar-logo a {
+    color: inherit;
+}
+
+a {
+    color: var(--theme-accent-light);
+}
+
+a:hover {
+    color: var(--theme-cloud);
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    background-color: var(--theme-slate);
+    color: var(--theme-text);
+    border: 1px solid var(--theme-steel);
+}
+
+button:hover {
+    background-color: var(--theme-accent);
+    border-color: var(--theme-accent-light);
+    color: var(--theme-ink);
+}
+
+input,
+select,
+textarea {
+    background-color: var(--theme-surface);
+    color: var(--theme-text);
+    border: 1px solid var(--theme-steel);
+    padding: 8px 10px;
+}
+
+::placeholder {
+    color: var(--theme-muted);
+}
+
+hr {
+    border-color: var(--theme-steel);
+}
+
+.navbar,
+.nav_bar_container,
+.sec_navbar {
+    background-color: var(--theme-surface);
+    color: var(--theme-text);
+}
+
+.nav_bar_container,
+.navbar,
+.offer-box,
+.wel-box,
+.table-content,
+.news-card,
+.team-member {
+    border-color: var(--theme-steel);
+    box-shadow: 0 4px 15px var(--theme-shadow);
+}
+
+.wel-section,
+.featured-section,
+.about_us,
+.pricing-section,
+.news-section,
+.team-section,
+.offer-section {
+    background-color: var(--theme-surface);
+    color: var(--theme-text);
+}
+
+.featured-section,
+.about_us {
+    background-color: var(--theme-slate);
+}
+
+.featured-category,
+.featured-btn,
+.get-started-btn,
+.par_photo_btn,
+.navbar_right .nav_reg_btn {
+    background-color: var(--theme-accent);
+    color: var(--theme-ink);
+    border-color: var(--theme-accent-light);
+}
+
+.featured-category,
+.featured-btn,
+.get-started-btn,
+.par_photo_btn,
+.navbar_right .nav_reg_btn:hover {
+    background-color: var(--theme-accent-light);
+}
+
+.wel-header,
+.featured-title,
+.offer-header,
+.about-container h2,
+.pricing-section h1,
+.team-container h1,
+.news-section h1 {
+    border-color: var(--theme-accent-light);
+}
+
+.wel-box:hover,
+.offer-box:hover,
+.table-content:hover {
+    background-color: var(--theme-slate);
+    color: var(--theme-text);
+}
+
+.footer {
+    background-color: var(--theme-ink);
+}
+
+.footer-links li a {
+    background-color: var(--theme-slate);
+}
+
+.footer-links li a:hover {
+    background-color: var(--theme-accent);
+    color: var(--theme-ink);
+}
+
+.ani1,
+.ani2,
+.ani3,
+.ani4 {
+    background-color: var(--theme-slate);
+}
+
+.ani1,
+.ani3 {
+    background-color: var(--theme-accent);
+}
+
+#main-title {
+    background-color: var(--theme-surface) !important;
+    color: var(--theme-accent-light) !important;
+}
+
+.product,
+.myproducts {
+    background-color: var(--theme-slate) !important;
+    color: var(--theme-text) !important;
+}
+
+#result,
+.container {
+    color: var(--theme-text);
+}
